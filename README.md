@@ -64,5 +64,97 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Freightify is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/freightify
+Freightify provides an AI‑powered freight rate management platform that centralises, manages and distributes spot and contract rates across global carriers. The solution offers a RateOS engine built on over 100,000 carrier rate sheets, integrates with TMS/ERP systems, and serves forwarders, shippers and logistics tech providers worldwide. It includes a core platform for procurement, management, quotation, customer portal, track‑trace, analytics, and an API product for developers to embed rate data into their workflows.
+
+**Areas:** Company · Freight · Logistics · RateManagement · API
+
+## Freightify on APIs.io
+
+Everything profiled for Freightify is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/freightify/](https://apis.io/providers/freightify/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Freightify API](https://apis.io/apis/freightify/freightify-api/) — Freightify provides API access to freight rate data and logistics operations as documented in the Help Center.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Freightify Domain Security](https://apis.io/security/freightify/freightify-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.freightify.com)
+- [Documentation](https://developer.freightify.com/)
+- [Getting started](https://help.freightify.com/en/article/getting-started-with-online-rate-search-admin)
+- [Pricing](https://www.freightify.com/pricing)
+- [Blog](https://www.freightify.com/blog)
+- [Terms of service](https://www.freightify.com/terms-of-service)
+- [Privacy policy](https://www.freightify.com/privacy-policy)
+- [GitHub](https://github.com/freightify)
+
+## API Evangelist rating
+
+**Kin Score 17.7** — emerging · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 25.5 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/freightify/](https://apis.io/providers/freightify/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Freightify: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/freightify/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
